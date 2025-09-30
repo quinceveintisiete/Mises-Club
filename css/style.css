@@ -1,0 +1,180 @@
+/* Fuente general */
+body {
+  margin: 0;
+  font-family: 'DM Serif Display', sans-serif;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  background: #ffffff;
+  padding: 1rem;
+}
+.navbar h1 { 
+    color: #3e2723;
+text-decoration: underline;
+text-decoration-thickness: 1px;
+text-underline-offset: 2px;
+ }
+.navbar ul { list-style: none; display: flex; gap: 1rem; }
+.navbar a { color: #3e2723; text-decoration: none; }
+
+/* Home */
+.home {
+  background-color: #3e2723;
+  color: rgb(138, 114, 114);
+  height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.home-text { background: rgba(0,0,0,0.5); padding: 20px; border-radius: 10px; }
+.btn-primary {
+    background-color: #ccc;
+    border: #ccc;
+}
+.btn-primary:hover {
+    background-color: darkgray;
+}
+/* Cards */
+.cards {
+  padding: 2rem;
+  text-align: center;
+}
+.card-container {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+}
+.btn-card {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background-color: #ffffff;
+  color: #000000;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background 0.3s;
+  cursor: pointer;
+}
+
+.btn-card:hover {
+  background-color: #c8c8c8;
+}
+
+.btn-card2 {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background-color: #ffffff;
+  color: #000000;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background 0.3s;
+  cursor: pointer;
+}
+
+.btn-card2:hover {
+  background-color: #c8c8c8;
+}
+
+.card {
+  border: 1px solid #ccc;
+  padding: 1rem;
+  width: 250px;
+  border-radius: 8px;
+  transition: transform 0.3s;
+  background-color: #3e2723;
+  color:#ccc
+}
+.cards h2 {
+  text-decoration: underline;
+text-decoration-thickness: 1px;
+text-underline-offset: 2px;
+}
+.card:hover { 
+  transform: scale(1.05);
+background-color: #523833;
+color:#ecdbdb }
+.card img { width: 100%; border-radius: 8px; }
+
+/* Café Liberty */
+.liberty {
+  padding: 2rem;
+  text-align: center;
+}
+.liberty h2 {
+  text-decoration: underline;
+text-decoration-thickness: 1px;
+text-underline-offset: 2px;
+}
+.liberty h3 {
+  font-size: 18px
+}
+.grid-liberty {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+}
+.grid-liberty img { width: 100%; border-radius: 8px; }
+
+/* Contacto */
+.contacto {
+  padding: 2rem;
+  background: #f8f8f8;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+  margin: auto;
+}
+input, textarea, select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.form-buttons {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Ubicación */
+
+.location {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 2rem 0;
+}
+
+.location h2 {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+  margin-bottom: 1rem;
+}
+
+
+/* Footer */
+footer {
+  background: #3e2723;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+footer i {
+  margin: 0 5px;
+}
+
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .card-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
