@@ -97,25 +97,29 @@ body {
 .home-text {
   position: relative;
   z-index: 1;
-  background: rgba(0,0,0,0.4);
+  background: rgba(0,0,0,0.8);
   padding: 20px;
   border-radius: 10px;
 }
 
 .btn-primary {
-    background-color: #ccc;
-    border: #ccc;
+    background-color: #ffffff;
+    border: #ffffff;
+    color: #3e2723;
 }
+
 .btn-primary:hover {
-    background-color: darkgray;
+    background-color: #aa8a7f;
+    color: #3e2723
 }
 
 .btn-primary:focus,
 .btn-primary:active,
 .btn-primary:focus-visible {
-  background-color: darkgray !important;
-  border-color: darkgray !important;
+  background-color: #aa8a7f !important;
+  border-color: #aa8a7f !important;
   outline: none !important;
+  color: #3e2723 !important;
   box-shadow: none !important;
 }
 
@@ -126,30 +130,48 @@ body {
   text-align: center;
 }
 
+.cards h2 {
+  margin-top: 1.5rem;
+  margin-bottom: 3rem;
+}
+
 .card-container {
   display: flex;
+  justify-content: space-between;
+  align-items: stretch;
   gap: 2rem;
-  justify-content: center;
+  width: 100%;
 }
 
-.btn-card {
-  display: inline-block;
-  padding: 0.5rem 1rem;
-  background-color: #ffffff;
-  color: #000000;
-  text-decoration: none;
+.card {
+  flex: 1;
+  border: 1px solid #ccc;
+  padding: 1.8rem;
+  border-radius: 10px;
+  transition: transform 0.3s;
+  background-color: #3e2723;
+  color: #ccc;
+  box-sizing: border-box;
+}
+
+.card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
   border-radius: 8px;
-  transition: background 0.3s;
-  cursor: pointer;
+  object-position: 50% 30%;
 }
 
-.btn-card:hover {
-  background-color: #c8c8c8;
+.card:hover { 
+  transform: scale(1.04);
+  background-color: #523833;
+  color: #ecdbdb;
 }
 
+.btn-card,
 .btn-card2 {
   display: inline-block;
-  padding: 0.5rem 1rem;
+  padding: 0.6rem 1.2rem;
   background-color: #ffffff;
   color: #000000;
   text-decoration: none;
@@ -158,32 +180,16 @@ body {
   cursor: pointer;
 }
 
+.btn-card:hover,
 .btn-card2:hover {
   background-color: #c8c8c8;
 }
 
-.card {
-  border: 1px solid #ccc;
-  padding: 1rem;
-  width: 250px;
-  border-radius: 8px;
-  transition: transform 0.3s;
-  background-color: #3e2723;
-  color:#ccc
-}
-
 .cards h2 {
   text-decoration: underline;
-text-decoration-thickness: 1px;
-text-underline-offset: 2px;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
 }
-
-.card:hover { 
-  transform: scale(1.05);
-background-color: #523833;
-color:#ecdbdb }
-
-.card img { width: 100%; border-radius: 8px; }
 
 /* Café Liberty */
 
@@ -196,10 +202,28 @@ color:#ecdbdb }
   text-decoration: underline;
 text-decoration-thickness: 1px;
 text-underline-offset: 2px;
+margin-bottom: 2.5rem;
 }
 
 .liberty h3 {
   font-size: 18px
+}
+
+.liberty-text {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto 1.5rem;
+  text-align: left;
+}
+
+.liberty-text p {
+  flex: 1;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #3e2723;
 }
 
 .grid-liberty {
@@ -229,6 +253,15 @@ text-underline-offset: 2px;
 
 /* Bootstrap */
 
+.accordion-text h2 {
+text-decoration: underline;
+text-decoration-thickness: 1px;
+text-underline-offset: 2px;
+margin-top: 1.5rem;
+margin-bottom: 3rem;
+text-align: center;
+}
+
 .accordion-button {
   background-color: #3e2723;
   color: #fff;
@@ -257,6 +290,17 @@ text-underline-offset: 2px;
   background: #f8f8f8;
 }
 
+.contacto h2 {
+   text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+  margin-bottom: 0.5rem;
+  text-align: center;
+  font-size: 1.8rem;
+  margin-top: 1.5rem;
+  margin-bottom: 3rem;
+}
+
 form {
   display: flex;
   flex-direction: column;
@@ -273,8 +317,15 @@ input, textarea, select {
 
 .radio-group {
   display: flex;
-  gap: 1rem;
+  flex-direction: column;
   align-items: center;
+  gap: 1rem;
+  text-align: center;
+}
+
+.radio-group p {
+  margin: 0;
+  font-weight: 600;
 }
 
 .radio-group label {
@@ -282,6 +333,7 @@ input, textarea, select {
   align-items: center;
   gap: 0.25rem;
   cursor: pointer;
+  justify-content: center;
 }
 
 .form-buttons {
@@ -295,18 +347,61 @@ input, textarea, select {
   display: flex;
   flex-direction: column;
   align-items: center;
-  margin: 2rem 0;
+  width: 100%;
+  margin: 1rem 0;
+  padding: 0 1rem;
+  box-sizing: border-box;
 }
 
 .location h2 {
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 2px;
-  margin-bottom: 1rem;
+  margin-bottom: 0.5rem;
+  text-align: center;
+  font-size: 1.8rem;
+  margin-top: 1.5rem;
+  margin-bottom: 3rem;
 }
 
+.location iframe {
+  width: 100%;
+  max-width: 800px;
+  height: 250px;
+  border: 0;
+  border-radius: 6px;
+  margin-bottom: 3rem;
+}
+
+/* Botón subir */
+
+#scrollToTop {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background-color: #3e2723;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 24px;
+}
+
+#scrollToTop:hover {
+  background-color: #5d4037;
+}
+
+#scrollToTop .material-icons {
+  font-size: 24px;
+}
 
 /* Footer */
+
 footer {
   background: #3e2723;
   color: white;
@@ -318,20 +413,72 @@ footer i { margin: 0 5px; }
 
 /* Responsivo */
 
+@media (max-width: 1024px) {
+  .navbar ul {
+    gap: 1rem;
+  }
+  .home {
+    height: 50vh;
+    padding: 2rem 1rem;
+  }
+  .card-container {
+    gap: 1rem;
+  }
+  .card img {
+    height: 200px;
+  }
+.grid-liberty {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 8px;
+  }
+  .liberty-text {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .liberty-text p {
+    width: 100%;
+  }
+  .location iframe {
+    max-width: 100%;
+    height: 200px;
+  }
+  form {
+    max-width: 90%;
+  }
+}
+
+/* Responsivo Celulares */
+
 @media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .navbar ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+  }
   .card-container {
     flex-direction: column;
     align-items: center;
   }
-}
-
-@media (max-width: 1024px) {
-  .navbar ul { gap: 0.5rem; }
-}
-
-@media (max-width: 360px) {
-  h1 { font-size: 1.4rem; text-align: center; }
-  .navbar ul { flex-direction: column; align-items: center; }
-  .home { height: auto; padding: 2rem 1rem; }
-  .card { width: 90%; }
+  .card {
+    width: 90%;
+  }
+  .home {
+    height: auto;
+    padding: 2rem 1rem;
+  }
+.grid-liberty {
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  }
+  .liberty-text p {
+    font-size: 1rem;
+  }
+  .location iframe {
+    height: 180px;
+  }
 }
